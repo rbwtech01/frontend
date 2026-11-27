@@ -34,15 +34,17 @@ Open http://localhost:3000.
 - Responsive desktop/mobile sidebar navigation
 - Shared design system and reusable page shell
 - Add income and expense transactions
+- Manage categories through the backend; categories with transactions or budget limits cannot be deleted
+- Set monthly and category budget limits, saved through the backend and compared with that month's expenses
 - Search and filter transactions
 - Delete transactions
 - Dashboard totals calculated from transaction data
 - Browser LocalStorage persistence
 - Charts for cash flow and category spending
-- Starter layouts for budgets, accounts, goals, reports, recurring payments, notifications and settings
+- Starter layouts for accounts, goals, reports, recurring payments, notifications and settings
 
 ## Notes
 - Demo data is fictional and uses INR formatting.
-- The dashboard and transaction pages are interactive. Several secondary pages currently use illustrative starter data and UI.
+- The dashboard, transaction, category and budget pages are interactive. Other secondary pages use illustrative starter data and UI.
 - LocalStorage is for learning only. Add authentication and a server-side database such as Supabase before using this for real financial records.
 - The seeded dates are sample data and can be changed in `lib/data.ts`.
